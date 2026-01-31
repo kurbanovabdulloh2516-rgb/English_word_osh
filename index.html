@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>English World | Центр и Детский сад</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4fbff;
+    color:#003366;
+}
+header{
+    background:linear-gradient(90deg,#00b894,#0984e3);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+header img{
+    width:120px;
+}
+nav{
+    background:#003366;
+    text-align:center;
+    padding:10px;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:35px 20px;
+}
+h2{
+    color:#0077aa;
+}
+.box{
+    background:#e6f7ff;
+    padding:25px;
+    border-radius:12px;
+    margin-top:20px;
+}
+ul li{
+    margin:8px 0;
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+button{
+    background:#00b894;
+    color:white;
+    border:none;
+    padding:14px;
+    width:100%;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:6px;
+}
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img 
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuof3VNSWYzVNonG4gqE-CGI6kJQt-7B3-mA&s" 
+    alt="Картинка из интернета" 
+    width="300">
+
+    <p>Центр английского языка & Детский сад</p>
+</header>
+
+<nav>
+    <a href="#center">Центр</a>
+    <a href="#kindergarten">Детский сад</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<!-- ЦЕНТР -->
+<section id="center">
+<h2>📘 Центр английского языка</h2>
+
+<p>
+<b>English World</b> — современный центр английского языка,
+где дети и подростки учат английский уверенно, интересно и результативно.
+Мы открываем путь к международному образованию и будущему 🌍
+</p>
+
+<ul>
+<li>👶 Младшие курсы: <b>0–4 уровни</b></li>
+<li>🎓 Старшие курсы: <b>0–10 уровней</b></li>
+<li>📜 Сертификат после окончания курса</li>
+<li>🌎 Возможность учёбы в <b>140+ странах</b></li>
+</ul>
+
+<div class="box">
+<h3>Анкета ученика</h3>
+
+<form id="studentForm">
+<input type="text" id="studentName" placeholder="Имя и фамилия">
+<input type="text" id="studentClass" placeholder="Класс">
+<input type="number" id="studentnumber" placeholder="Телефон номер">
+
+<label>Хотели бы изучать английский язык?</label>
+<select id="studentEnglish">
+<option>Да</option>
+<option>Нет</option>
+</select>
+
+<label>Хотели бы поехать за границу?</label>
+<select id="studentAmerica">
+<option>Да</option>
+<option>Нет</option>
+</select>
+
+<label>Для чего вам английский?</label>
+<select id="studentGoal">
+<option>Учёба</option>
+<option>Работа</option>
+<option>Путешествия</option>
+</select>
+
+<button type="submit">Отправить анкету</button>
+</form>
+</div>
+</section>
+
+<!-- САДИК -->
+<section id="kindergarten">
+<h2>🧸 Английский детский сад (2+)</h2>
+
+<p>
+<b>English World Kindergarten</b> — уютный и безопасный детский сад,
+где дети с 2 лет изучают английский язык через игры, песни и общение 💚
+</p>
+
+<ul>
+<li>👶 Возраст: <b>2+</b></li>
+<li>🎵 Обучение через игру</li>
+<li>🧠 Раннее развитие</li>
+<li>❤️ Забота и внимание</li>
+</ul>
+
+<div class="box">
+<h3>Анкета для родителей</h3>
+
+<form id="parentForm">
+<input type="text" id="parentName" placeholder="Имя родителя">
+<input type="text" id="childName" placeholder="Имя ребёнка">
+<input type="number" id="childAge" placeholder="Возраст ребёнка">
+<input type="number" id="childnumber" placeholder="Телефон номер родителя">
+
+<label>Хотите, чтобы ребёнок учил английский?</label>
+<select id="childEnglish">
+<option>Да</option>
+<option>Нет</option>
+</select>
+
+<label>Готовы отдать сына/дочь в английский садик?</label>
+<select id="childKindergarten">
+<option>Да</option>
+<option>Нет</option>
+</select>
+
+<label>Важно ли вам раннее развитие?</label>
+<select id="childDevelopment">
+<option>Да</option>
+<option>Нет</option>
+</select>
+
+<button type="submit">Записаться</button>
+</form>
+</div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<footer id="contact">
+<p>📍 Адрес: Ахунов 43</p>
+<p>📞 Телефон: <b>0553720800</b></p>
+<p>📸 Instagram: <b>@englishworld_osh</b></p>
+</footer>
+
+<!-- ✅ ОТПРАВКА НА WHATSAPP -->
+<script>
+const phoneNumber = "996553720800";
+
+// Анкета ученика
+document.getElementById("studentForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let message =
+    "📘 Анкета ученика:%0A" +
+    "Имя: " + document.getElementById("studentName").value + "%0A" +
+    "Класс: " + document.getElementById("studentClass").value + "%0A" +
+    "Телефон номер: " + document.getElementById("studentnumber").value + "%0A" +
+    "Хотели бы изучать английский язык?: " + document.getElementById("studentEnglish").value + "%0A" +
+    "Хотели бы поехать за границу?: " + document.getElementById("studentAmerica").value + "%0A" +
+    "Для чего вам английский?: " + document.getElementById("studentGoal").value;
+
+    window.open("https://wa.me/" + phoneNumber + "?text=" + message, "_blank");
+});
+
+// Анкета родителей
+document.getElementById("parentForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let message =
+    "🧸 Анкета детского сада:%0A" +
+    "Родитель: " + document.getElementById("parentName").value + "%0A" +
+    "Ребёнок: " + document.getElementById("childName").value + "%0A" +
+    "Возраст: " + document.getElementById("childAge").value + "%0A" +
+    "Номер Родителя: " + document.getElementById("childnumber").value + "%0A" +
+    "Хотите, чтобы ребёнок учил английский?: " + document.getElementById("childEnglish").value + "%0A" +
+    "Готовы отдать сына/дочь в английский садик?: " + document.getElementById("childKindergarten").value + "%0A" +
+    "Важно ли вам раннее развитие?: " + document.getElementById("childDevelopment").value;
+
+    window.open("https://wa.me/" + phoneNumber + "?text=" + message, "_blank");
+});
+</script>
+
+</body>
+</html>
